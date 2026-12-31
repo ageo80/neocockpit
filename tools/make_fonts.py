@@ -72,7 +72,7 @@ def main():
     for weight, narrow in ((400, 0.92), (500, 0.92), (700, 0.895)):
         make('NeoCockpit', weight, subsets(folder, 'exo-2', weight, ('latin', 'latin-ext', 'extra', 'cyrillic', 'cyrillic-ext')),
              ROOT / f'fonts/NeoCockpit-{weight}.ttf', narrow=narrow)
-    make('NeoDigits', 500, subsets(folder, 'oxanium', 500, ('latin', 'latin-ext')), ROOT / 'fonts/NeoDigits-500.ttf')
+    make('NeoDigits', 500, subsets(folder, 'oxanium', 500, ('latin', 'latin-ext')), ROOT / 'fonts/NeoDigits-500.ttf', narrow=0.93)
 
 
 if __name__ == '__main__':

@@ -106,13 +106,7 @@ jobs:
           PYTHON=python PREVIEW_CACHE="$PWD/.preview-cache" sh web/wasm/build.sh
       - name: Test the preview
         if: steps.stale.outputs.stale == 'true'
-        # Every test, also after one that fails, so one run names them all.
-        run: |
-          failed=0
-          while read -r line; do
-            echo "+ $line"; PYTHON=python sh -c "$line" || { echo "FAILED: $line"; failed=1; }
-          done < <(grep -E '^("?\$PYTHON"?|python|node) ' web/wasm/test.sh)
-          exit $failed
+        run: PYTHON=python sh web/wasm/test.sh
       # On the head the branch has now, with the editor built on that head (web/wasm/land.py).
       # Every commit on main carries the owner as its author (the repository's rule), this one too.
       - name: Land the rebuilt preview
