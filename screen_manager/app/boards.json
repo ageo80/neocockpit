@@ -4977,6 +4977,173 @@
   "wide_slots": false,
   "width": 800
  },
+ "checkout/waveshare5b.yaml": {
+  "alert": {
+   "line": 34,
+   "title_line": 45
+  },
+  "battery": false,
+  "board": "waveshare5b",
+  "camera": {
+   "full": [
+    1024,
+    600
+   ],
+   "thumb": [
+    525,
+    295
+   ]
+  },
+  "can_standby": false,
+  "catalog": {
+   "calibrate": false,
+   "choices": {},
+   "inch": 5.0,
+   "model": "ESP32-S3-Touch-LCD-5B",
+   "name": "Waveshare",
+   "order": 36,
+   "recommended": false,
+   "settings": [],
+   "status": "experimental",
+   "touch": "GT911"
+  },
+  "chip": "ESP32-S3",
+  "columns": 3,
+  "dimmable": false,
+  "dpi": 237,
+  "esphome": "2026.11.1",
+  "features": [],
+  "firmware": "0.88.0",
+  "fonts": {
+   "headline": 38,
+   "icon": 59,
+   "icon_home": 47,
+   "icon_mini": 36,
+   "label": 25,
+   "large_title": 75,
+   "setpoint": 89,
+   "sublabel": 22,
+   "sublabel_big": 29,
+   "watch_icon": 25,
+   "watch_value": 53
+  },
+  "height": 600,
+  "hotspot": true,
+  "icon_bpp": 4,
+  "inks": 0,
+  "look": "standard",
+  "max_bar_items": 12,
+  "max_pages": 24,
+  "max_tiles": 128,
+  "modules": [
+   "dock",
+   "vacuum_card",
+   "cover_groups",
+   "clock_faces",
+   "clock_page",
+   "doorbell",
+   "camera_controls",
+   "call",
+   "text_card",
+   "light_presets",
+   "todo",
+   "text_edit",
+   "sections",
+   "takeover",
+   "energy_history",
+   "cover_window",
+   "scene_tiles",
+   "living_icons",
+   "saver_menu"
+  ],
+  "orientations": {
+   "landscape": {
+    "camera": {
+     "full": [
+      1024,
+      600
+     ],
+     "thumb": [
+      525,
+      295
+     ]
+    },
+    "columns": 3,
+    "height": 600,
+    "max": [
+     5,
+     5
+    ],
+    "min": [
+     1,
+     1
+    ],
+    "rotation": 0,
+    "rows": 3,
+    "width": 1024
+   },
+   "portrait": {
+    "camera": {
+     "full": [
+      600,
+      1024
+     ],
+     "thumb": [
+      498,
+      280
+     ]
+    },
+    "columns": 1,
+    "height": 1024,
+    "max": [
+     2,
+     8
+    ],
+    "min": [
+     1,
+     1
+    ],
+    "rotation": 90,
+    "rows": 5,
+    "width": 600
+   }
+  },
+  "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "call_room",
+   "camera_controls",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
+  "rows": 3,
+  "section": {
+   "band": 52,
+   "ink_top": 6,
+   "line": 29,
+   "title_top": 23
+  },
+  "spacing": {
+   "circle": 75,
+   "dock": [
+    124,
+    155
+   ],
+   "gap": 12,
+   "gap_y": 12,
+   "margin": 16,
+   "page_bar": 65,
+   "radius": 17,
+   "tile_pad": 17,
+   "top": 68
+  },
+  "tier": "full",
+  "wide_slots": false,
+  "width": 1024
+ },
  "checkout/waveshare7.yaml": {
   "alert": {
    "line": 19,
@@ -13926,6 +14093,173 @@
   "wide_slots": false,
   "width": 800
  },
+ "packages/waveshare5b.yaml": {
+  "alert": {
+   "line": 34,
+   "title_line": 45
+  },
+  "battery": false,
+  "board": "waveshare5b",
+  "camera": {
+   "full": [
+    1024,
+    600
+   ],
+   "thumb": [
+    525,
+    295
+   ]
+  },
+  "can_standby": false,
+  "catalog": {
+   "calibrate": false,
+   "choices": {},
+   "inch": 5.0,
+   "model": "ESP32-S3-Touch-LCD-5B",
+   "name": "Waveshare",
+   "order": 36,
+   "recommended": false,
+   "settings": [],
+   "status": "experimental",
+   "touch": "GT911"
+  },
+  "chip": "ESP32-S3",
+  "columns": 3,
+  "dimmable": false,
+  "dpi": 237,
+  "esphome": "2026.11.1",
+  "features": [],
+  "firmware": "0.88.0",
+  "fonts": {
+   "headline": 38,
+   "icon": 59,
+   "icon_home": 47,
+   "icon_mini": 36,
+   "label": 25,
+   "large_title": 75,
+   "setpoint": 89,
+   "sublabel": 22,
+   "sublabel_big": 29,
+   "watch_icon": 25,
+   "watch_value": 53
+  },
+  "height": 600,
+  "hotspot": true,
+  "icon_bpp": 4,
+  "inks": 0,
+  "look": "standard",
+  "max_bar_items": 12,
+  "max_pages": 24,
+  "max_tiles": 128,
+  "modules": [
+   "dock",
+   "vacuum_card",
+   "cover_groups",
+   "clock_faces",
+   "clock_page",
+   "doorbell",
+   "camera_controls",
+   "call",
+   "text_card",
+   "light_presets",
+   "todo",
+   "text_edit",
+   "sections",
+   "takeover",
+   "energy_history",
+   "cover_window",
+   "scene_tiles",
+   "living_icons",
+   "saver_menu"
+  ],
+  "orientations": {
+   "landscape": {
+    "camera": {
+     "full": [
+      1024,
+      600
+     ],
+     "thumb": [
+      525,
+      295
+     ]
+    },
+    "columns": 3,
+    "height": 600,
+    "max": [
+     5,
+     5
+    ],
+    "min": [
+     1,
+     1
+    ],
+    "rotation": 0,
+    "rows": 3,
+    "width": 1024
+   },
+   "portrait": {
+    "camera": {
+     "full": [
+      600,
+      1024
+     ],
+     "thumb": [
+      498,
+      280
+     ]
+    },
+    "columns": 1,
+    "height": 1024,
+    "max": [
+     2,
+     8
+    ],
+    "min": [
+     1,
+     1
+    ],
+    "rotation": 90,
+    "rows": 5,
+    "width": 600
+   }
+  },
+  "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "call_room",
+   "camera_controls",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
+  "rows": 3,
+  "section": {
+   "band": 52,
+   "ink_top": 6,
+   "line": 29,
+   "title_top": 23
+  },
+  "spacing": {
+   "circle": 75,
+   "dock": [
+    124,
+    155
+   ],
+   "gap": 12,
+   "gap_y": 12,
+   "margin": 16,
+   "page_bar": 65,
+   "radius": 17,
+   "tile_pad": 17,
+   "top": 68
+  },
+  "tier": "full",
+  "wide_slots": false,
+  "width": 1024
+ },
  "packages/waveshare7.yaml": {
   "alert": {
    "line": 19,
@@ -17902,6 +18236,173 @@
   "tier": "full",
   "wide_slots": false,
   "width": 800
+ },
+ "waveshare5b": {
+  "alert": {
+   "line": 34,
+   "title_line": 45
+  },
+  "battery": false,
+  "board": "waveshare5b",
+  "camera": {
+   "full": [
+    1024,
+    600
+   ],
+   "thumb": [
+    525,
+    295
+   ]
+  },
+  "can_standby": false,
+  "catalog": {
+   "calibrate": false,
+   "choices": {},
+   "inch": 5.0,
+   "model": "ESP32-S3-Touch-LCD-5B",
+   "name": "Waveshare",
+   "order": 36,
+   "recommended": false,
+   "settings": [],
+   "status": "experimental",
+   "touch": "GT911"
+  },
+  "chip": "ESP32-S3",
+  "columns": 3,
+  "dimmable": false,
+  "dpi": 237,
+  "esphome": "2026.11.1",
+  "features": [],
+  "firmware": "0.88.0",
+  "fonts": {
+   "headline": 38,
+   "icon": 59,
+   "icon_home": 47,
+   "icon_mini": 36,
+   "label": 25,
+   "large_title": 75,
+   "setpoint": 89,
+   "sublabel": 22,
+   "sublabel_big": 29,
+   "watch_icon": 25,
+   "watch_value": 53
+  },
+  "height": 600,
+  "hotspot": true,
+  "icon_bpp": 4,
+  "inks": 0,
+  "look": "standard",
+  "max_bar_items": 12,
+  "max_pages": 24,
+  "max_tiles": 128,
+  "modules": [
+   "dock",
+   "vacuum_card",
+   "cover_groups",
+   "clock_faces",
+   "clock_page",
+   "doorbell",
+   "camera_controls",
+   "call",
+   "text_card",
+   "light_presets",
+   "todo",
+   "text_edit",
+   "sections",
+   "takeover",
+   "energy_history",
+   "cover_window",
+   "scene_tiles",
+   "living_icons",
+   "saver_menu"
+  ],
+  "orientations": {
+   "landscape": {
+    "camera": {
+     "full": [
+      1024,
+      600
+     ],
+     "thumb": [
+      525,
+      295
+     ]
+    },
+    "columns": 3,
+    "height": 600,
+    "max": [
+     5,
+     5
+    ],
+    "min": [
+     1,
+     1
+    ],
+    "rotation": 0,
+    "rows": 3,
+    "width": 1024
+   },
+   "portrait": {
+    "camera": {
+     "full": [
+      600,
+      1024
+     ],
+     "thumb": [
+      498,
+      280
+     ]
+    },
+    "columns": 1,
+    "height": 1024,
+    "max": [
+     2,
+     8
+    ],
+    "min": [
+     1,
+     1
+    ],
+    "rotation": 90,
+    "rows": 5,
+    "width": 600
+   }
+  },
+  "own_icons": true,
+  "preview_lacks": [
+   "call",
+   "call_direct",
+   "call_room",
+   "camera_controls",
+   "doorbell",
+   "energy_history",
+   "group_covers",
+   "saver_menu"
+  ],
+  "rows": 3,
+  "section": {
+   "band": 52,
+   "ink_top": 6,
+   "line": 29,
+   "title_top": 23
+  },
+  "spacing": {
+   "circle": 75,
+   "dock": [
+    124,
+    155
+   ],
+   "gap": 12,
+   "gap_y": 12,
+   "margin": 16,
+   "page_bar": 65,
+   "radius": 17,
+   "tile_pad": 17,
+   "top": 68
+  },
+  "tier": "full",
+  "wide_slots": false,
+  "width": 1024
  },
  "waveshare7": {
   "alert": {

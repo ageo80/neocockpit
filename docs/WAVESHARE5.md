@@ -1,8 +1,8 @@
 # Waveshare ESP32-S3-Touch-LCD-5, 800 × 480
 
 This is the **ESP32-S3-Touch-LCD-5** with 800 x 480 glass: the board of the
-Waveshare 4.3-inch with a 5-inch IPS panel. Not the **5B**, which has 1024 x 600 glass and is not
-supported.
+Waveshare 4.3-inch with a 5-inch IPS panel. Not the **5B**, which has 1024 x 600 glass and
+its own package ([WAVESHARE5B.md](WAVESHARE5B.md)).
 
 Waveshare's own library (ESP32_Display_Panel) gives the 4.3-inch and the 5-inch the same RGB pins, the same panel
 timings, the same GT911 touch on the same I2C bus and the same CH422G expander lines for the panel's reset, the touch

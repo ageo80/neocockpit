@@ -14,7 +14,7 @@ on:
       boards:
         description: The boards to build. All of them takes some four hours.
         type: choice
-        options: [sample, all]
+        options: [sample, all, waveshare5b]
         default: sample
 
 permissions:
@@ -151,7 +151,9 @@ jobs:
       # commit.
       - name: tools/check.sh --firmware
         run: |
-          if [ "$BOARDS" = sample ]; then
+          if [ "$BOARDS" = waveshare5b ]; then
+            bash tools/check.sh --firmware --board "$BOARDS"
+          elif [ "$BOARDS" = sample ]; then
             bash tools/check.sh --firmware --sample
           elif [ -z "$BASE" ]; then
             bash tools/check.sh --firmware

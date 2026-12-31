@@ -1,5 +1,5 @@
 name: NeoCockpit Screen Manager
-version: "0.4.140"
+version: "0.4.141"
 slug: esp_screen_manager
 description: "NeoCockpit: car-dashboard style touch screens for Home Assistant. Choose tiles for your ESP32 screens, 2.8 to 10.1 inch, without reflashing."
 url: https://github.com/ageo80/neocockpit

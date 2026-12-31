@@ -1,3 +1,6 @@
+## 0.4.141 (firmware 0.88.0)
+- **The Waveshare 5B (ESP32-S3-Touch-LCD-5B, 1024 x 600) is here, as an experimental screen.** Choose it in **New screen**. It has the timings of its maker; nobody has run it on the glass yet, so tell what you see.
+
 ## 0.4.140 (firmware 0.88.0)
 - **NeoCockpit: a new look, as the instrument cluster of a car.** This is the first version of NeoCockpit, made from Tessera 0.4.139 (firmware 0.87.0). A blue-black page with cards of tinted glass, each with two lit corners in the colour of its state.
 - **Rings are rev counters.** The rings of the console and of a sensor are cut into segments, with a scale inside that lights up to where the ring stands.
