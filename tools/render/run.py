@@ -657,6 +657,8 @@ class Run:
         await self.call('render_page', page=0)
         await self.page_done(0)
         await asyncio.sleep(0.5)
+        self.client.switch_command(self.dark_switch.key, False)  # a screen starts dark, and this round ends in light
+        await asyncio.sleep(1)
         before = await self.render('_standing-before', keep=False)
         start = len(self.lines)
         self.client.switch_command(self.dock_switch.key, True)
