@@ -68,9 +68,10 @@ def subsets(folder, family, weight, names):
 
 def main():
     folder = sys.argv[1]
-    for weight in (400, 500, 700):
+    # As narrow as the words were in Tessera's Roboto, so every translation fits where it did.
+    for weight, narrow in ((400, 0.92), (500, 0.92), (700, 0.895)):
         make('NeoCockpit', weight, subsets(folder, 'exo-2', weight, ('latin', 'latin-ext', 'extra', 'cyrillic', 'cyrillic-ext')),
-             ROOT / f'fonts/NeoCockpit-{weight}.ttf', narrow=0.95)  # so the translations fit where they did
+             ROOT / f'fonts/NeoCockpit-{weight}.ttf', narrow=narrow)
     make('NeoDigits', 500, subsets(folder, 'oxanium', 500, ('latin', 'latin-ext')), ROOT / 'fonts/NeoDigits-500.ttf')
 
 
