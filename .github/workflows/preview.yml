@@ -104,7 +104,18 @@ jobs:
           # shellcheck source=/dev/null
           source ~/emsdk/emsdk_env.sh
           PYTHON=python PREVIEW_CACHE="$PWD/.preview-cache" sh web/wasm/build.sh
-          PYTHON=python sh web/wasm/test.sh
+      # Kept for two days, so a failing test can be looked at without a build.
+      - uses: actions/upload-artifact@v4
+        if: steps.stale.outputs.stale == 'true'
+        with:
+          name: preview
+          path: |
+            web/src/wasm
+            web/wasm/generated
+          retention-days: 2
+      - name: Test the preview
+        if: steps.stale.outputs.stale == 'true'
+        run: PYTHON=python sh web/wasm/test.sh
       # On the head the branch has now, with the editor built on that head (web/wasm/land.py).
       # Every commit on main carries the owner as its author (the repository's rule), this one too.
       - name: Land the rebuilt preview

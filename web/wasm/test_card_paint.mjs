@@ -9,7 +9,7 @@ import { connection, configure } from './test_protocol.mjs';
 const SHAPE = { width: 480, height: 480, dpi: 170, columns: 3, rows: 3 };
 const tile = { entity: 'light.desk', name: 'Desk', state: 'off', a: { supported_color_modes: ['brightness'] }, slot: 0, o: {} };
 // The colours of components/smart_display/theme.h this test expects (the table is the source; these are its values).
-const CARD = { light: 0xffffff, dark: 0x1a1a1a }, BLUE = { light: 0xd9eafb, dark: 0x1c3448 };
+const CARD = { light: 0xffffff, dark: 0x0a131d }, BLUE = { light: 0xd9eafb, dark: 0x0b2a42 };
 
 const m = await createFirmware();
 assert.equal(m._preview_init(SHAPE.width, SHAPE.height, SHAPE.dpi, SHAPE.columns, SHAPE.rows), 1);

@@ -209,6 +209,7 @@ int preview_init(int w, int h, int display_dpi, int columns, int rows) {
   if (display || !profile || w < 160 || h < 160 || w > 2560 || h > 2560 || columns < 1 || rows < 1 ||
       columns > 8 || rows > 8 || columns * rows > 64) return 0;
   width = w; height = h;
+  settings_screen::dark_mode = 0;  // a new screen starts dark; the preview starts light and is told (preview_dark)
   lv_init();
   lv_tick_set_cb(esphome::millis);
   draw_buffer.resize(size_t(width) * height);
