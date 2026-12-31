@@ -346,7 +346,7 @@ int main() {
   // as no key of ESP Screens.
   {
     const Row &debug = row_named(pages[4], "Debug mode");
-    assert(debug.kind == Kind::toggle && &debug == &row_named(pages[4], "Tessera") + 2 && (&debug - 1)->kind == Kind::group);
+    assert(debug.kind == Kind::toggle && &debug == &row_named(pages[4], "NeoCockpit") + 2 && (&debug - 1)->kind == Kind::group);
     assert(debug_mode == 0 && value_text(debug) == "Off");
     const int stored_before = stored, applied_before = applied;
     const std::string key_before = last_key;
