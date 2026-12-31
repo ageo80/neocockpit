@@ -67,7 +67,7 @@ static void setup_firmware_ui(lv_obj_t *root) {
   lv_style_set_pad_left(style_tile, 13);
   lv_style_set_pad_right(style_tile, 13);
   lv_style_set_pad_top(style_tile, 13);
-  lv_style_set_radius(style_tile, 24);
+  lv_style_set_radius(style_tile, 13);
   lv_style_set_shadow_opa(style_tile, static_cast<uint8_t>(102.0f));
   lv_style_set_shadow_width(style_tile, 0);
 

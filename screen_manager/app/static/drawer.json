@@ -1,37 +1,37 @@
 {
  "firmware": {
   "full": {
-   "binary": "assets/firmware_preview-4TI8emaL.bin",
-   "script": "assets/firmware_preview-script-Br58Y489.bin"
+   "binary": "assets/firmware_preview-1evpigR-.bin",
+   "script": "assets/firmware_preview-script-51ypC5jX.bin"
   },
   "lite": {
-   "binary": "assets/firmware_preview_lite-zUCVgEWe.bin",
-   "script": "assets/firmware_preview_lite-script-CPq3q32P.bin"
+   "binary": "assets/firmware_preview_lite-A7zK1uCH.bin",
+   "script": "assets/firmware_preview_lite-script-Bneh3EFC.bin"
   }
  },
  "fonts": {
-  "crowpanel101": "assets/fonts-crowpanel101-BwvnsDI9.bin",
-  "reterminale1001": "assets/fonts-reterminale1001-00yW897z.bin",
-  "waveshare7": "assets/fonts-waveshare7-CtG93mBY.bin",
-  "cyd": "assets/fonts-cyd-BMXLKmKk.bin",
-  "freenovefnk0104s": "assets/fonts-freenovefnk0104s-DccZM7le.bin",
-  "hosyond40": "assets/fonts-hosyond40-B6xxubEx.bin",
-  "jc8012p4a1v3": "assets/fonts-jc8012p4a1v3-CJ0UlVlW.bin",
-  "jc3248w535": "assets/fonts-jc3248w535-CGKIywjp.bin",
-  "guition": "assets/fonts-guition-DUPJMI-V.bin",
-  "jc1060p470v2": "assets/fonts-jc1060p470v2-DrR3DtFn.bin",
-  "waveshare7b": "assets/fonts-waveshare7b-D9Uwrd2L.bin",
-  "sensecapd1": "assets/fonts-sensecapd1-BjQLao1K.bin",
-  "waveshare5": "assets/fonts-waveshare5-DLmhipKW.bin",
-  "reterminald1001": "assets/fonts-reterminald1001-CAPfvY7e.bin",
-  "wavesharep47": "assets/fonts-wavesharep47-Dwi_T421.bin",
-  "waveshare43": "assets/fonts-waveshare43-BfOSN0IU.bin",
-  "jc4880p443": "assets/fonts-jc4880p443-besmIO_q.bin",
-  "waveshare43c": "assets/fonts-waveshare43c-CaZC29rJ.bin",
-  "reterminalsticky": "assets/fonts-reterminalsticky-dW0ySioX.bin",
-  "design_254": "assets/fonts-design_254-CC6mTpLr.bin",
-  "wavesharep4": "assets/fonts-wavesharep4-DDGp5Rh6.bin",
-  "tab5": "assets/fonts-tab5-B9J-JqcQ.bin"
+  "crowpanel101": "assets/fonts-crowpanel101-IgzNO92n.bin",
+  "reterminale1001": "assets/fonts-reterminale1001-o8bgvi-D.bin",
+  "waveshare7": "assets/fonts-waveshare7-zcYl7ABq.bin",
+  "cyd": "assets/fonts-cyd-Bsyspv4e.bin",
+  "freenovefnk0104s": "assets/fonts-freenovefnk0104s-CHNZzvIk.bin",
+  "hosyond40": "assets/fonts-hosyond40-DoHHhesI.bin",
+  "jc8012p4a1v3": "assets/fonts-jc8012p4a1v3-DFZpBQEc.bin",
+  "jc3248w535": "assets/fonts-jc3248w535-C618cYHl.bin",
+  "guition": "assets/fonts-guition-DG3hAy5b.bin",
+  "jc1060p470v2": "assets/fonts-jc1060p470v2-DI6U4sGF.bin",
+  "waveshare7b": "assets/fonts-waveshare7b-CbZS0oi6.bin",
+  "sensecapd1": "assets/fonts-sensecapd1-xB76SVqK.bin",
+  "waveshare5": "assets/fonts-waveshare5-DyxwkmGZ.bin",
+  "reterminald1001": "assets/fonts-reterminald1001-yG9Io-fx.bin",
+  "wavesharep47": "assets/fonts-wavesharep47-CHbWeoTJ.bin",
+  "waveshare43": "assets/fonts-waveshare43-BgQk_UaT.bin",
+  "jc4880p443": "assets/fonts-jc4880p443-Dv5Q_l1f.bin",
+  "waveshare43c": "assets/fonts-waveshare43c-VRabDefb.bin",
+  "reterminalsticky": "assets/fonts-reterminalsticky-Zk1UcIk3.bin",
+  "design_254": "assets/fonts-design_254-Ce0JszmZ.bin",
+  "wavesharep4": "assets/fonts-wavesharep4-dUqhX-F1.bin",
+  "tab5": "assets/fonts-tab5-CE78W5Ge.bin"
  },
  "profiles": [
   {
@@ -123,5 +123,5 @@
    "tier": "full"
   }
  ],
- "plugin_abi": "3b5a3e5f62fc9622"
+ "plugin_abi": "de10856e7540baf4"
 }
