@@ -42,6 +42,7 @@ def make(name, style, sources, target, narrow=1.0):
             glyphs[key], cmap[code] = pen.glyph(), key
             metrics[key] = (round(width * scale * narrow), 0)
     build = FontBuilder(UPM, isTTF=True)
+    build.updateHead(created=3881260800, modified=3881260800)  # the same file from every run
     build.setupGlyphOrder(list(glyphs))
     build.setupCharacterMap(cmap)
     build.setupGlyf(glyphs)
@@ -55,6 +56,7 @@ def make(name, style, sources, target, narrow=1.0):
     build.setupOS2(sTypoAscender=ASCENT, sTypoDescender=DESCENT, sTypoLineGap=0, usWinAscent=ASCENT,
                    usWinDescent=-DESCENT, sCapHeight=CAP, usWeightClass=style)
     build.setupPost()
+    build.font.recalcTimestamp = False
     build.save(target)
     print(target.name, len(cmap), 'characters,', target.stat().st_size, 'bytes')
 
