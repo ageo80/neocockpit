@@ -1,0 +1,37 @@
+/* The cluster round the editor (NeoCockpit): what tokens.css cannot say with a colour. Read after app.css and
+   new-screen.css, and only decoration: no size, place or order of a part changes here. */
+:root { --hud-grid: color-mix(in srgb, var(--accent) 7%, transparent); --hud-arm: 14px; }
+
+/* The ground: a fine grid that fades from the top, as the projection of a head-up display. */
+.app:not(.phone) > .main { background-color: var(--ground);
+  background-image: radial-gradient(120% 70% at 60% 0, color-mix(in srgb, var(--accent) 9%, transparent), transparent 62%),
+    linear-gradient(var(--hud-grid) 1px, transparent 1px), linear-gradient(90deg, var(--hud-grid) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px, 32px 32px; background-attachment: local; }
+
+/* Two lit corners on what stands on it as a card, as on the screens' tiles. */
+.card, .panel, .inspector { --hud: var(--accent);
+  background-image: linear-gradient(var(--hud), var(--hud)), linear-gradient(var(--hud), var(--hud)), linear-gradient(var(--hud), var(--hud)), linear-gradient(var(--hud), var(--hud));
+  background-repeat: no-repeat; background-size: var(--hud-arm) 2px, 2px var(--hud-arm), var(--hud-arm) 2px, 2px var(--hud-arm);
+  background-position: 0 0, 0 0, 100% 100%, 100% 100%; }
+
+/* Titles and the labels of a group in the wide setting of an instrument. */
+.main-head h1, .set-head h1, .panel-head h1 { letter-spacing: 0.02em; }
+.side .label { text-transform: uppercase; letter-spacing: 0.12em; font-size: 10.5px; color: color-mix(in srgb, var(--accent) 60%, var(--muted)); }
+.side .brand .txt { letter-spacing: 0.04em; }
+
+/* The chosen row of the sidebar: a lit bar at its left. */
+.side .nav-item[aria-current]:not([aria-current="false"]), .side .screen-item.selected .nav-item { box-shadow: inset 2px 0 0 var(--accent); }
+
+/* The key that acts is lit. */
+.btn.primary { box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent), 0 0 18px color-mix(in srgb, var(--accent) 28%, transparent); }
+.btn.primary:hover:not(:disabled) { box-shadow: 0 0 0 1px var(--accent), 0 0 24px color-mix(in srgb, var(--accent) 45%, transparent); }
+.btn.primary:disabled { box-shadow: none; }
+
+/* A screen's frame stands in a breath of its light. */
+.page > .device { filter: drop-shadow(0 0 22px color-mix(in srgb, var(--accent) 16%, transparent)); }
+
+@media (prefers-contrast: more) {
+  .app:not(.phone) > .main { background-image: none; }
+  .btn.primary, .btn.primary:hover:not(:disabled) { box-shadow: none; }
+  .page > .device { filter: none; }
+}
